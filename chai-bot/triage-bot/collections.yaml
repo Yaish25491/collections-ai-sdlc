@@ -1,0 +1,15 @@
+# collections.yaml — repos to scan
+collections:
+  - ansible-collections/microsoft.mecm
+  - ansible-collections/microsoft.iis
+  - ansible-collections/microsoft.scom
+  - ansible-collections/ansible.windows
+  - ansible-collections/microsoft.ad
+  - ansible-collections/microsoft.hyperv
+  - ansible-collections/microsoft.scvmm
+  - ansible-collections/splunk.enterprise
+  - ansible-collections/splunk.itsi
+  - ansible-collections/splunk.es
+  - ansible-collections/ansible.oci
+  - redhat-cop/infra.windows_ops
+

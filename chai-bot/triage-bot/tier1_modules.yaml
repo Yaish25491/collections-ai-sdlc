@@ -1,0 +1,67 @@
+# tier1_modules.yaml — modules that receive priority GitHub-issue triage
+# Selection: union of direct modules in the global 80% execution-volume Pareto core
+# and direct modules in the top 10% by supported-customer breadth.
+tier1_modules:
+  amazon.aws:
+    - amazon.aws.s3_object
+    - amazon.aws.sts_assume_role
+    - amazon.aws.ec2_instance_info
+    - amazon.aws.ec2_instance
+  ansible.windows:
+    - ansible.windows.win_shell
+    - ansible.windows.win_file
+    - ansible.windows.win_copy
+    - ansible.windows.win_powershell
+    - ansible.windows.win_command
+    - ansible.windows.win_service
+    - ansible.windows.win_stat
+    - ansible.windows.win_reboot
+    - ansible.windows.win_ping
+    - ansible.windows.win_package
+    - ansible.windows.win_find
+    - ansible.windows.win_service_info
+    - ansible.windows.win_get_url
+    - ansible.windows.win_regedit
+    - ansible.windows.win_template
+    - ansible.windows.win_reg_stat
+    - ansible.windows.win_group_membership
+    - ansible.windows.win_updates
+    - ansible.windows.win_feature
+    - ansible.windows.win_uri
+    - ansible.windows.win_user
+    - ansible.windows.win_wait_for
+    - ansible.windows.win_acl
+    - ansible.windows.win_certificate_store
+    - ansible.windows.win_user_right
+    - ansible.windows.setup
+    - ansible.windows.win_environment
+    - ansible.windows.win_tempfile
+    - ansible.windows.win_timezone
+    - ansible.windows.win_dns_record
+    - ansible.windows.win_path
+  azure.azcollection:
+    - azure.azcollection.azure_rm_virtualmachine_info
+    - azure.azcollection.azure_rm_virtualmachine
+  cisco.ios:
+    - cisco.ios.ios_command
+    - cisco.ios.ios_config
+    - cisco.ios.ios_facts
+    - cisco.ios.ios
+  microsoft.ad:
+    - microsoft.ad.group
+    - microsoft.ad.object_info
+    - microsoft.ad.membership
+    - microsoft.ad.computer
+    - microsoft.ad.user
+  servicenow.itsm:
+    - servicenow.itsm.api_info
+    - servicenow.itsm.api
+    - servicenow.itsm.change_request
+    - servicenow.itsm.incident
+    - servicenow.itsm.change_request_info
+    - servicenow.itsm.configuration_item_info
+  vmware.vmware:
+    - vmware.vmware.vm_powerstate
+    - vmware.vmware.vm_snapshot
+  vmware.vmware_rest:
+    - vmware.vmware_rest.vcenter_vm_info
